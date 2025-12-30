@@ -1,6 +1,6 @@
 # 2-Link Manipulator Control System
 
-**Team:** Aura framing
+**Team:** Aura framing<br>
 **Course:** Systems Thinking 2025, IIIT Hyderabad
 
 ## Description
